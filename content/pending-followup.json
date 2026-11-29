@@ -1,24 +1,23 @@
 {
   "status": "pending",
-  "date": "2026-11-28",
-  "quote": "Build a stronger financial future by making room for your goals before the month begins.",
-  "youtubeTitle": "Make Room for Your Financial Goals | Filter Funds",
-  "youtubeDescription": "A stronger financial routine starts with giving your priorities a place in your monthly plan. Make room for your goals, keep your choices intentional, and build progress one month at a time.\n\nLearn more at www.filterfunds.com",
-  "instagramCaption": "Give your financial goals a place in the plan before the month gets busy. A little intention can help your priorities stay visible in everyday choices.\n\nwww.filterfunds.com",
+  "date": "2026-11-29",
+  "quote": "Financial discipline is making your priorities easier to follow than your impulses.",
+  "youtubeTitle": "Make Your Financial Priorities Easier to Follow",
+  "youtubeDescription": "A thoughtful financial routine can help keep your priorities in focus when everyday impulses compete for attention. Build habits that support your goals, one choice at a time.\n\nLearn more at www.filterfunds.com",
+  "instagramCaption": "Make your priorities easier to follow than your impulses. Small, considered choices can help keep your financial goals in view.\n\nwww.filterfunds.com",
   "hashtags": [
     "#FilterFunds",
     "#FinancialDiscipline",
     "#MoneyHabits",
     "#PersonalFinance",
+    "#InvestingMindset",
     "#LongTermInvesting",
     "#WealthBuilding",
-    "#InvestingMindset"
+    "#FinancialGoals"
   ],
-  "releaseTag": "post-2026-11-28",
-  "videoUrl": "https://github.com/SriSitharth/Filter_Funds_Content_Automation/releases/download/post-2026-11-28/filter-funds-post-2026-11-28.mp4",
-  "coverUrl": "https://github.com/SriSitharth/Filter_Funds_Content_Automation/releases/download/post-2026-11-28/filter-funds-post-2026-11-28-cover.jpg",
-  "createdAt": "2026-11-28T12:04:56.958Z",
-  "followUpAt": "2026-11-29T00:04:56.958Z",
-  "lastAttemptAt": "2026-11-28T22:11:36.842Z",
-  "lastError": "publish-youtube-followup: invalid_grant"
+  "releaseTag": "post-2026-11-29",
+  "videoUrl": "https://github.com/SriSitharth/Filter_Funds_Content_Automation/releases/download/post-2026-11-29/filter-funds-post-2026-11-29.mp4",
+  "coverUrl": "https://github.com/SriSitharth/Filter_Funds_Content_Automation/releases/download/post-2026-11-29/filter-funds-post-2026-11-29-cover.jpg",
+  "createdAt": "2026-11-29T12:18:05.085Z",
+  "followUpAt": "2026-11-30T00:18:05.085Z"
 }
