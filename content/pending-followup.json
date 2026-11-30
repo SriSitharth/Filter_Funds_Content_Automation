@@ -1,25 +1,21 @@
 {
   "status": "pending",
-  "date": "2026-11-29",
-  "quote": "Financial discipline is making your priorities easier to follow than your impulses.",
-  "youtubeTitle": "Make Your Financial Priorities Easier to Follow",
-  "youtubeDescription": "A thoughtful financial routine can help keep your priorities in focus when everyday impulses compete for attention. Build habits that support your goals, one choice at a time.\n\nLearn more at www.filterfunds.com",
-  "instagramCaption": "Make your priorities easier to follow than your impulses. Small, considered choices can help keep your financial goals in view.\n\nwww.filterfunds.com",
+  "date": "2026-11-30",
+  "quote": "A portfolio review is a chance to realign your choices with the future you’re building.",
+  "youtubeTitle": "Review Your Portfolio with Purpose | Filter Funds",
+  "youtubeDescription": "A thoughtful portfolio review can help you check whether your investments still align with your goals, time horizon, and comfort with risk. Focus on your plan rather than reacting to short-term market moves. Learn more at www.filterfunds.com",
+  "instagramCaption": "Pause, review, and reconnect your investing choices with the future you want to build. A thoughtful check-in can help keep your plan on track. Learn more at www.filterfunds.com",
   "hashtags": [
     "#FilterFunds",
-    "#FinancialDiscipline",
-    "#MoneyHabits",
-    "#PersonalFinance",
     "#InvestingMindset",
     "#LongTermInvesting",
-    "#WealthBuilding",
-    "#FinancialGoals"
+    "#FinancialDiscipline",
+    "#PersonalFinance",
+    "#WealthBuilding"
   ],
-  "releaseTag": "post-2026-11-29",
-  "videoUrl": "https://github.com/SriSitharth/Filter_Funds_Content_Automation/releases/download/post-2026-11-29/filter-funds-post-2026-11-29.mp4",
-  "coverUrl": "https://github.com/SriSitharth/Filter_Funds_Content_Automation/releases/download/post-2026-11-29/filter-funds-post-2026-11-29-cover.jpg",
-  "createdAt": "2026-11-29T12:18:05.085Z",
-  "followUpAt": "2026-11-30T00:18:05.085Z",
-  "lastAttemptAt": "2026-11-29T22:12:50.080Z",
-  "lastError": "publish-youtube-followup: invalid_grant"
+  "releaseTag": "post-2026-11-30",
+  "videoUrl": "https://github.com/SriSitharth/Filter_Funds_Content_Automation/releases/download/post-2026-11-30/filter-funds-post-2026-11-30.mp4",
+  "coverUrl": "https://github.com/SriSitharth/Filter_Funds_Content_Automation/releases/download/post-2026-11-30/filter-funds-post-2026-11-30-cover.jpg",
+  "createdAt": "2026-11-30T14:08:21.136Z",
+  "followUpAt": "2026-12-01T02:08:21.136Z"
 }
