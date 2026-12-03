@@ -18,5 +18,7 @@
   "videoUrl": "https://github.com/SriSitharth/Filter_Funds_Content_Automation/releases/download/post-2026-12-03/filter-funds-post-2026-12-03.mp4",
   "coverUrl": "https://github.com/SriSitharth/Filter_Funds_Content_Automation/releases/download/post-2026-12-03/filter-funds-post-2026-12-03-cover.jpg",
   "createdAt": "2026-12-03T02:48:59.043Z",
-  "followUpAt": "2026-12-03T14:48:59.043Z"
+  "followUpAt": "2026-12-03T14:48:59.043Z",
+  "lastAttemptAt": "2026-12-03T17:23:54.659Z",
+  "lastError": "publish-instagram-story: Instagram API POST /28780073431629167/media failed: {\"message\":\"Error validating access token: Session has expired on Thursday, 03-Dec-26 01:14:33 PST. The current time is Thursday, 03-Dec-26 09:23:53 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AdZsQONxZ7ji_IaOUfc02fO\"}; publish-youtube-followup: invalid_grant"
 }
