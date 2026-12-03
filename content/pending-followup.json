@@ -1,25 +1,22 @@
 {
   "status": "pending",
-  "date": "2026-12-01",
-  "quote": "The best money decisions are often the quiet ones you keep making after the excitement has passed.",
-  "youtubeTitle": "The Quiet Decisions That Build Financial Strength",
-  "youtubeDescription": "Lasting financial habits rarely need applause. Keep making thoughtful choices, stay focused on your goals, and give your plans time to take shape. Explore more at www.filterfunds.com",
-  "instagramCaption": "Not every meaningful money choice feels exciting. Often, progress comes from the thoughtful decisions you keep making over time. Stay steady and keep your goals in view.\n\nwww.filterfunds.com",
+  "date": "2026-12-03",
+  "quote": "A financial routine that fits your life is easier to keep—and easier to build on.",
+  "youtubeTitle": "Build Financial Habits That Last | Filter Funds",
+  "youtubeDescription": "Lasting financial progress starts with habits that fit your everyday life. Keep your goals in view, choose a routine you can sustain, and give consistency time to work. Explore more at www.filterfunds.com",
+  "instagramCaption": "The best financial routine isn’t the most complicated one—it’s the one you can keep. Choose habits that fit your life and let consistency support the goals you’re building. Find more at www.filterfunds.com",
   "hashtags": [
     "#FilterFunds",
     "#FinancialDiscipline",
+    "#MoneyHabits",
     "#InvestingMindset",
     "#LongTermInvesting",
     "#WealthBuilding",
-    "#PersonalFinance",
-    "#MoneyHabits",
-    "#FinancialGoals"
+    "#PersonalFinance"
   ],
-  "releaseTag": "post-2026-12-01",
-  "videoUrl": "https://github.com/SriSitharth/Filter_Funds_Content_Automation/releases/download/post-2026-12-01/filter-funds-post-2026-12-01.mp4",
-  "coverUrl": "https://github.com/SriSitharth/Filter_Funds_Content_Automation/releases/download/post-2026-12-01/filter-funds-post-2026-12-01-cover.jpg",
-  "createdAt": "2026-12-01T21:43:09.259Z",
-  "followUpAt": "2026-12-02T09:43:09.259Z",
-  "lastAttemptAt": "2026-12-02T13:10:38.918Z",
-  "lastError": "publish-youtube-followup: invalid_grant"
+  "releaseTag": "post-2026-12-03",
+  "videoUrl": "https://github.com/SriSitharth/Filter_Funds_Content_Automation/releases/download/post-2026-12-03/filter-funds-post-2026-12-03.mp4",
+  "coverUrl": "https://github.com/SriSitharth/Filter_Funds_Content_Automation/releases/download/post-2026-12-03/filter-funds-post-2026-12-03-cover.jpg",
+  "createdAt": "2026-12-03T02:48:59.043Z",
+  "followUpAt": "2026-12-03T14:48:59.043Z"
 }
