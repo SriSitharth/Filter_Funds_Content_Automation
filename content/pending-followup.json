@@ -1,24 +1,23 @@
 {
   "status": "pending",
-  "date": "2026-12-11",
-  "quote": "Wealth building starts when your money has a plan before it has a destination.",
-  "youtubeTitle": "Give Your Money a Plan | A Simple Wealth-Building Mindset",
-  "youtubeDescription": "A thoughtful money plan can help align everyday choices with the future you want to build. Keep your goals clear, your habits realistic, and your approach focused on the long term. Learn more at www.filterfunds.com",
-  "instagramCaption": "Give your money a plan before the month gets busy. Clear priorities can make everyday financial choices more intentional. Explore more at www.filterfunds.com",
+  "date": "2026-12-12",
+  "quote": "Give your savings a first claim on your income, not just whatever remains at month’s end.",
+  "youtubeTitle": "Make Saving a Priority, Not an Afterthought | Filter Funds",
+  "youtubeDescription": "A simple shift in your monthly routine can help your financial priorities stay on track: set aside savings before everyday spending takes over. Build a habit that fits your life and keep your goals in view. Learn more at www.filterfunds.com",
+  "instagramCaption": "Let your goals have a place in your budget from the start. Prioritizing savings can make a consistent money habit easier to maintain. Start with a step that fits your life.\n\nwww.filterfunds.com",
   "hashtags": [
     "#FilterFunds",
     "#PersonalFinance",
-    "#WealthBuilding",
-    "#MoneyHabits",
+    "#SavingHabits",
     "#FinancialDiscipline",
-    "#LongTermInvesting",
-    "#InvestingMindset"
+    "#WealthBuilding",
+    "#MoneyMindset",
+    "#LongTermGoals",
+    "#SmartMoneyHabits"
   ],
-  "releaseTag": "post-2026-12-11",
-  "videoUrl": "https://github.com/SriSitharth/Filter_Funds_Content_Automation/releases/download/post-2026-12-11/filter-funds-post-2026-12-11.mp4",
-  "coverUrl": "https://github.com/SriSitharth/Filter_Funds_Content_Automation/releases/download/post-2026-12-11/filter-funds-post-2026-12-11-cover.jpg",
-  "createdAt": "2026-12-11T19:55:39.291Z",
-  "followUpAt": "2026-12-12T07:55:39.291Z",
-  "lastAttemptAt": "2026-12-12T07:46:18.368Z",
-  "lastError": "publish-instagram-story: Instagram API POST /28780073431629167/media failed: {\"message\":\"Error validating access token: Session has expired on Thursday, 03-Dec-26 01:14:33 PST. The current time is Friday, 11-Dec-26 23:46:17 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Ag_dWMLxCRK0oGGebtVX1zZ\"}; publish-youtube-followup: invalid_grant"
+  "releaseTag": "post-2026-12-12",
+  "videoUrl": "https://github.com/SriSitharth/Filter_Funds_Content_Automation/releases/download/post-2026-12-12/filter-funds-post-2026-12-12.mp4",
+  "coverUrl": "https://github.com/SriSitharth/Filter_Funds_Content_Automation/releases/download/post-2026-12-12/filter-funds-post-2026-12-12-cover.jpg",
+  "createdAt": "2026-12-12T18:40:00.144Z",
+  "followUpAt": "2026-12-13T06:40:00.144Z"
 }
