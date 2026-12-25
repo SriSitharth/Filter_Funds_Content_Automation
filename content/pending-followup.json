@@ -18,5 +18,7 @@
   "videoUrl": "https://github.com/SriSitharth/Filter_Funds_Content_Automation/releases/download/post-2026-12-25/filter-funds-post-2026-12-25.mp4",
   "coverUrl": "https://github.com/SriSitharth/Filter_Funds_Content_Automation/releases/download/post-2026-12-25/filter-funds-post-2026-12-25-cover.jpg",
   "createdAt": "2026-12-25T10:55:25.913Z",
-  "followUpAt": "2026-12-25T22:55:25.913Z"
+  "followUpAt": "2026-12-25T22:55:25.913Z",
+  "lastAttemptAt": "2026-12-25T20:43:52.790Z",
+  "lastError": "publish-youtube-followup: invalid_grant"
 }
