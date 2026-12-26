@@ -1,24 +1,23 @@
 {
   "status": "pending",
-  "date": "2026-12-25",
-  "quote": "Let your financial progress be measured by the thoughtful choices you can keep making.",
-  "youtubeTitle": "Build Financial Progress Through Consistent Choices | Filter Funds",
-  "youtubeDescription": "Lasting financial progress is shaped by thoughtful choices repeated over time. Keep your priorities clear, stay patient with your plan, and focus on habits that fit your life. Explore more at www.filterfunds.com",
-  "instagramCaption": "Progress doesn’t need to be dramatic to matter. Keep making thoughtful choices that support the future you’re building. Explore more at www.filterfunds.com",
+  "date": "2026-12-26",
+  "quote": "A steady investing habit turns your long-term intentions into actions you can return to.",
+  "youtubeTitle": "Build Long-Term Wealth with Steady Investing Habits | Filter Funds",
+  "youtubeDescription": "Long-term investing is shaped by thoughtful choices repeated over time. Keep your approach clear, consistent, and aligned with your goals. Learn more at www.filterfunds.com",
+  "instagramCaption": "Your future goals deserve more than good intentions—they deserve a habit you can return to. Keep investing thoughtfully and consistently. Learn more at www.filterfunds.com",
   "hashtags": [
     "#FilterFunds",
-    "#FinancialDiscipline",
     "#InvestingMindset",
     "#LongTermInvesting",
+    "#FinancialDiscipline",
     "#WealthBuilding",
     "#PersonalFinance",
+    "#SIPDiscipline",
     "#MoneyHabits"
   ],
-  "releaseTag": "post-2026-12-25",
-  "videoUrl": "https://github.com/SriSitharth/Filter_Funds_Content_Automation/releases/download/post-2026-12-25/filter-funds-post-2026-12-25.mp4",
-  "coverUrl": "https://github.com/SriSitharth/Filter_Funds_Content_Automation/releases/download/post-2026-12-25/filter-funds-post-2026-12-25-cover.jpg",
-  "createdAt": "2026-12-25T10:55:25.913Z",
-  "followUpAt": "2026-12-25T22:55:25.913Z",
-  "lastAttemptAt": "2026-12-25T20:43:52.790Z",
-  "lastError": "publish-youtube-followup: invalid_grant"
+  "releaseTag": "post-2026-12-26",
+  "videoUrl": "https://github.com/SriSitharth/Filter_Funds_Content_Automation/releases/download/post-2026-12-26/filter-funds-post-2026-12-26.mp4",
+  "coverUrl": "https://github.com/SriSitharth/Filter_Funds_Content_Automation/releases/download/post-2026-12-26/filter-funds-post-2026-12-26-cover.jpg",
+  "createdAt": "2026-12-26T10:26:06.715Z",
+  "followUpAt": "2026-12-26T22:26:06.715Z"
 }
