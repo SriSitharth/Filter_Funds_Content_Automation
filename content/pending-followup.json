@@ -1,25 +1,23 @@
 {
   "status": "pending",
-  "date": "2026-12-26",
-  "quote": "A steady investing habit turns your long-term intentions into actions you can return to.",
-  "youtubeTitle": "Build Long-Term Wealth with Steady Investing Habits | Filter Funds",
-  "youtubeDescription": "Long-term investing is shaped by thoughtful choices repeated over time. Keep your approach clear, consistent, and aligned with your goals. Learn more at www.filterfunds.com",
-  "instagramCaption": "Your future goals deserve more than good intentions—they deserve a habit you can return to. Keep investing thoughtfully and consistently. Learn more at www.filterfunds.com",
+  "date": "2026-12-27",
+  "quote": "A written money plan gives your intentions a clear next step.",
+  "youtubeTitle": "Give Your Financial Goals a Clear Next Step",
+  "youtubeDescription": "A written money plan can help turn good intentions into practical choices. Keep your priorities visible, review them regularly, and build habits that fit your life. Explore more at www.filterfunds.com",
+  "instagramCaption": "Your financial goals don’t need a perfect plan—just a clear next step. Write down what matters, then build a routine you can stick with. Visit www.filterfunds.com",
   "hashtags": [
     "#FilterFunds",
-    "#InvestingMindset",
-    "#LongTermInvesting",
     "#FinancialDiscipline",
-    "#WealthBuilding",
+    "#MoneyHabits",
     "#PersonalFinance",
-    "#SIPDiscipline",
-    "#MoneyHabits"
+    "#LongTermInvesting",
+    "#WealthBuilding",
+    "#InvestingMindset",
+    "#FinancialGoals"
   ],
-  "releaseTag": "post-2026-12-26",
-  "videoUrl": "https://github.com/SriSitharth/Filter_Funds_Content_Automation/releases/download/post-2026-12-26/filter-funds-post-2026-12-26.mp4",
-  "coverUrl": "https://github.com/SriSitharth/Filter_Funds_Content_Automation/releases/download/post-2026-12-26/filter-funds-post-2026-12-26-cover.jpg",
-  "createdAt": "2026-12-26T10:26:06.715Z",
-  "followUpAt": "2026-12-26T22:26:06.715Z",
-  "lastAttemptAt": "2026-12-26T19:31:32.842Z",
-  "lastError": "publish-youtube-followup: invalid_grant"
+  "releaseTag": "post-2026-12-27",
+  "videoUrl": "https://github.com/SriSitharth/Filter_Funds_Content_Automation/releases/download/post-2026-12-27/filter-funds-post-2026-12-27.mp4",
+  "coverUrl": "https://github.com/SriSitharth/Filter_Funds_Content_Automation/releases/download/post-2026-12-27/filter-funds-post-2026-12-27-cover.jpg",
+  "createdAt": "2026-12-27T10:35:51.140Z",
+  "followUpAt": "2026-12-27T22:35:51.140Z"
 }
