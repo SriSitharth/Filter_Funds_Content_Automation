@@ -1,25 +1,21 @@
 {
   "status": "pending",
-  "date": "2026-12-27",
-  "quote": "A written money plan gives your intentions a clear next step.",
-  "youtubeTitle": "Give Your Financial Goals a Clear Next Step",
-  "youtubeDescription": "A written money plan can help turn good intentions into practical choices. Keep your priorities visible, review them regularly, and build habits that fit your life. Explore more at www.filterfunds.com",
-  "instagramCaption": "Your financial goals don’t need a perfect plan—just a clear next step. Write down what matters, then build a routine you can stick with. Visit www.filterfunds.com",
+  "date": "2026-12-28",
+  "quote": "A thoughtful pause before spending can protect the goals you chose with care.",
+  "youtubeTitle": "A Small Pause Can Protect Your Financial Goals",
+  "youtubeDescription": "Build stronger financial habits one thoughtful choice at a time. A brief pause before spending can help keep your priorities in focus. Explore more at www.filterfunds.com",
+  "instagramCaption": "A thoughtful pause can bring your priorities back into focus. Before spending, ask whether the choice supports the future you’re building. Find more at www.filterfunds.com",
   "hashtags": [
     "#FilterFunds",
+    "#PersonalFinance",
     "#FinancialDiscipline",
     "#MoneyHabits",
-    "#PersonalFinance",
-    "#LongTermInvesting",
     "#WealthBuilding",
-    "#InvestingMindset",
-    "#FinancialGoals"
+    "#InvestingMindset"
   ],
-  "releaseTag": "post-2026-12-27",
-  "videoUrl": "https://github.com/SriSitharth/Filter_Funds_Content_Automation/releases/download/post-2026-12-27/filter-funds-post-2026-12-27.mp4",
-  "coverUrl": "https://github.com/SriSitharth/Filter_Funds_Content_Automation/releases/download/post-2026-12-27/filter-funds-post-2026-12-27-cover.jpg",
-  "createdAt": "2026-12-27T10:35:51.140Z",
-  "followUpAt": "2026-12-27T22:35:51.140Z",
-  "lastAttemptAt": "2026-12-27T19:54:52.923Z",
-  "lastError": "publish-youtube-followup: invalid_grant"
+  "releaseTag": "post-2026-12-28",
+  "videoUrl": "https://github.com/SriSitharth/Filter_Funds_Content_Automation/releases/download/post-2026-12-28/filter-funds-post-2026-12-28.mp4",
+  "coverUrl": "https://github.com/SriSitharth/Filter_Funds_Content_Automation/releases/download/post-2026-12-28/filter-funds-post-2026-12-28-cover.jpg",
+  "createdAt": "2026-12-28T12:00:59.922Z",
+  "followUpAt": "2026-12-29T00:00:59.922Z"
 }
