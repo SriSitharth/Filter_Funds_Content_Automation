@@ -1,23 +1,23 @@
 {
   "status": "pending",
-  "date": "2026-12-28",
-  "quote": "A thoughtful pause before spending can protect the goals you chose with care.",
-  "youtubeTitle": "A Small Pause Can Protect Your Financial Goals",
-  "youtubeDescription": "Build stronger financial habits one thoughtful choice at a time. A brief pause before spending can help keep your priorities in focus. Explore more at www.filterfunds.com",
-  "instagramCaption": "A thoughtful pause can bring your priorities back into focus. Before spending, ask whether the choice supports the future you’re building. Find more at www.filterfunds.com",
+  "date": "2026-12-29",
+  "quote": "Choose a savings amount you can sustain, then let consistency do its quiet work.",
+  "youtubeTitle": "Build Wealth Through Consistent Saving | Filter Funds",
+  "youtubeDescription": "Small, sustainable savings habits can bring your financial priorities into focus. Start with a routine that fits your life and keep showing up for the future you’re building. Explore more at www.filterfunds.com",
+  "instagramCaption": "You don’t need a perfect month to make progress. Choose a savings amount you can sustain, and keep the habit going. Small steps count. www.filterfunds.com",
   "hashtags": [
     "#FilterFunds",
-    "#PersonalFinance",
     "#FinancialDiscipline",
-    "#MoneyHabits",
+    "#SavingsHabit",
     "#WealthBuilding",
+    "#PersonalFinance",
+    "#MoneyMindset",
+    "#LongTermGoals",
     "#InvestingMindset"
   ],
-  "releaseTag": "post-2026-12-28",
-  "videoUrl": "https://github.com/SriSitharth/Filter_Funds_Content_Automation/releases/download/post-2026-12-28/filter-funds-post-2026-12-28.mp4",
-  "coverUrl": "https://github.com/SriSitharth/Filter_Funds_Content_Automation/releases/download/post-2026-12-28/filter-funds-post-2026-12-28-cover.jpg",
-  "createdAt": "2026-12-28T12:00:59.922Z",
-  "followUpAt": "2026-12-29T00:00:59.922Z",
-  "lastAttemptAt": "2026-12-29T00:15:10.014Z",
-  "lastError": "publish-youtube-followup: invalid_grant"
+  "releaseTag": "post-2026-12-29",
+  "videoUrl": "https://github.com/SriSitharth/Filter_Funds_Content_Automation/releases/download/post-2026-12-29/filter-funds-post-2026-12-29.mp4",
+  "coverUrl": "https://github.com/SriSitharth/Filter_Funds_Content_Automation/releases/download/post-2026-12-29/filter-funds-post-2026-12-29-cover.jpg",
+  "createdAt": "2026-12-29T11:25:51.966Z",
+  "followUpAt": "2026-12-29T23:25:51.966Z"
 }
