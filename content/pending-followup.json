@@ -1,23 +1,23 @@
 {
   "status": "pending",
-  "date": "2026-12-31",
-  "quote": "A financial reset begins with one honest look at where your money is going.",
-  "youtubeTitle": "One Honest Money Check-In Can Change Your Direction",
-  "youtubeDescription": "A simple review of your spending can help you make more intentional choices and give your financial priorities a clearer place in your plan. Start with curiosity, not judgment. Visit www.filterfunds.com",
-  "instagramCaption": "A money check-in isn’t about getting everything perfect. It’s a chance to notice, reset, and choose your next step with intention. Visit www.filterfunds.com",
+  "date": "2027-01-01",
+  "quote": "Make your financial habits simple enough to repeat, and meaningful enough to matter.",
+  "youtubeTitle": "Simple Financial Habits, Steady Progress",
+  "youtubeDescription": "Strong financial habits don’t need to be complicated. Choose a few practical actions you can repeat, stay patient with your progress, and keep your long-term priorities in view. Explore more at www.filterfunds.com",
+  "instagramCaption": "Simple habits can make a meaningful difference over time. Choose actions you can repeat, and keep your priorities at the center of your financial journey.\n\nwww.filterfunds.com",
   "hashtags": [
     "#FilterFunds",
-    "#PersonalFinance",
     "#FinancialDiscipline",
     "#MoneyHabits",
+    "#LongTermInvesting",
+    "#WealthBuilding",
+    "#PersonalFinance",
     "#InvestingMindset",
-    "#WealthBuilding"
+    "#SIPDiscipline"
   ],
-  "releaseTag": "post-2026-12-31",
-  "videoUrl": "https://github.com/SriSitharth/Filter_Funds_Content_Automation/releases/download/post-2026-12-31/filter-funds-post-2026-12-31.mp4",
-  "coverUrl": "https://github.com/SriSitharth/Filter_Funds_Content_Automation/releases/download/post-2026-12-31/filter-funds-post-2026-12-31-cover.jpg",
-  "createdAt": "2026-12-31T11:22:15.001Z",
-  "followUpAt": "2026-12-31T23:22:15.001Z",
-  "lastAttemptAt": "2026-12-31T21:28:09.200Z",
-  "lastError": "publish-youtube-followup: invalid_grant"
+  "releaseTag": "post-2027-01-01",
+  "videoUrl": "https://github.com/SriSitharth/Filter_Funds_Content_Automation/releases/download/post-2027-01-01/filter-funds-post-2027-01-01.mp4",
+  "coverUrl": "https://github.com/SriSitharth/Filter_Funds_Content_Automation/releases/download/post-2027-01-01/filter-funds-post-2027-01-01-cover.jpg",
+  "createdAt": "2027-01-01T11:34:33.093Z",
+  "followUpAt": "2027-01-01T23:34:33.093Z"
 }
