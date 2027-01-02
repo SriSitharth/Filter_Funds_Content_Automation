@@ -1,25 +1,21 @@
 {
   "status": "pending",
-  "date": "2027-01-01",
-  "quote": "Make your financial habits simple enough to repeat, and meaningful enough to matter.",
-  "youtubeTitle": "Simple Financial Habits, Steady Progress",
-  "youtubeDescription": "Strong financial habits don’t need to be complicated. Choose a few practical actions you can repeat, stay patient with your progress, and keep your long-term priorities in view. Explore more at www.filterfunds.com",
-  "instagramCaption": "Simple habits can make a meaningful difference over time. Choose actions you can repeat, and keep your priorities at the center of your financial journey.\n\nwww.filterfunds.com",
+  "date": "2027-01-02",
+  "quote": "Let your investing plan be simple enough to follow through changing seasons.",
+  "youtubeTitle": "A Simple Investing Plan for the Long Term | Filter Funds",
+  "youtubeDescription": "Long-term investing is less about reacting to every change and more about following a thoughtful plan. Build habits that fit your life and revisit them with care. Learn more at www.filterfunds.com",
+  "instagramCaption": "Markets and life move through different seasons. Keep your investing plan thoughtful, clear, and suited to the long term. Learn more at www.filterfunds.com",
   "hashtags": [
     "#FilterFunds",
-    "#FinancialDiscipline",
-    "#MoneyHabits",
-    "#LongTermInvesting",
-    "#WealthBuilding",
-    "#PersonalFinance",
     "#InvestingMindset",
-    "#SIPDiscipline"
+    "#LongTermInvesting",
+    "#FinancialDiscipline",
+    "#WealthBuilding",
+    "#PersonalFinance"
   ],
-  "releaseTag": "post-2027-01-01",
-  "videoUrl": "https://github.com/SriSitharth/Filter_Funds_Content_Automation/releases/download/post-2027-01-01/filter-funds-post-2027-01-01.mp4",
-  "coverUrl": "https://github.com/SriSitharth/Filter_Funds_Content_Automation/releases/download/post-2027-01-01/filter-funds-post-2027-01-01-cover.jpg",
-  "createdAt": "2027-01-01T11:34:33.093Z",
-  "followUpAt": "2027-01-01T23:34:33.093Z",
-  "lastAttemptAt": "2027-01-01T21:45:29.045Z",
-  "lastError": "publish-youtube-followup: invalid_grant"
+  "releaseTag": "post-2027-01-02",
+  "videoUrl": "https://github.com/SriSitharth/Filter_Funds_Content_Automation/releases/download/post-2027-01-02/filter-funds-post-2027-01-02.mp4",
+  "coverUrl": "https://github.com/SriSitharth/Filter_Funds_Content_Automation/releases/download/post-2027-01-02/filter-funds-post-2027-01-02-cover.jpg",
+  "createdAt": "2027-01-02T10:40:54.032Z",
+  "followUpAt": "2027-01-02T22:40:54.032Z"
 }
